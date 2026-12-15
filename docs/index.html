@@ -1,27 +1,78 @@
 <!doctype html>
 <html lang="es-CO">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad de Gojintory</title>
-<style>
-  body {margin:0 auto; padding:clamp(20px,6vw,64px) 22px; max-width:640px; color:#29231f; background:#fcf9f2; font:17px/1.55 system-ui,sans-serif}
-  h1,h2 {line-height:1.16; font-family:Georgia,serif}
-  h1 {font-size:clamp(32px,6vw,46px); margin:12px 0}
-  h2 {font-size:24px; margin:32px 0 8px}
-  p {margin:6px 0}
-  a,strong {color:#85263e}
-</style>
-<main>
-  <strong>Gojintory</strong>
-  <h1>Política de privacidad</h1>
-  <p>Actualizada el 15 de diciembre de 2026</p>
-  <h2>Datos en tu celular</h2>
-  <p>Gojintory guarda los nombres de productos y versiones, los precios, las cantidades y el historial de ventas con su fecha y hora en una base de datos privada de la app. Usa esos datos para calcular las existencias y el valor del inventario.</p>
-  <h2>Uso sin conexión</h2>
-  <p>La app funciona sin cuenta y sin internet. No envía tu inventario ni datos personales al desarrollador o a terceros. No incluye publicidad, rastreadores ni servicios de análisis.</p>
-  <h2>Conservación y eliminación</h2>
-  <p>Los registros permanecen en el celular hasta que borres los datos de la app o la desinstales. Para eliminarlos, abre Ajustes de Android, ve a Aplicaciones, elige Gojintory y pulsa Almacenamiento y Borrar datos. Esta acción elimina todo el inventario y las ventas. Gojintory no mantiene copias en la nube y no puede recuperar esos registros.</p>
-  <h2>Contacto y soporte</h2>
-  <p>Si decides escribir a <a href="mailto:santifiqui80@gmail.com">santifiqui80@gmail.com</a>, el equipo de Gojintory usará tu dirección y tu mensaje para atender la consulta. El correo se gestiona fuera de la app a través de Gmail. Conservamos la correspondencia mientras sea necesaria para darte soporte. Puedes solicitar su eliminación en la misma dirección. Evita incluir datos de clientes o información confidencial.</p>
-</main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#85263e">
+  <meta name="description" content="Descarga Gojintory para Android y controla productos, existencias y ventas desde tu celular, incluso sin conexión.">
+  <title>Gojintory · Inventario para Android</title>
+  <link rel="icon" type="image/png" href="/gojintory.png">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Gojintory, inicio">
+        <img src="/gojintory.png" alt="" width="42" height="42">
+        <span>Gojintory</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#funciones">Funciones</a>
+        <a class="nav-download" href="#descargar">Descargar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy" id="descargar">
+        <p class="eyebrow"><span></span> Inventario para Android</p>
+        <h1 id="hero-title">Tu inventario,<br>en tu <em>bolsillo.</em></h1>
+        <p class="intro">Registra productos, controla las existencias y lleva el historial de ventas desde tu celular. Funciona incluso sin internet.</p>
+        <a class="download" href="https://github.com/XYosman/Gojintory/releases/latest/download/Gojintory.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>
+          Descargar APK
+        </a>
+        <p class="download-note">Android 7.0 o posterior · Descarga desde GitHub</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="phone">
+          <div class="phone-camera"></div>
+          <div class="phone-screen">
+            <div class="app-title"><img src="/gojintory-adaptive.png" alt="" width="29" height="29"> Gojintory</div>
+            <div class="app-tabs"><span>Disponibles</span><span>Agotados</span><span>Ventas</span></div>
+            <div class="app-summary"><small>Valor en inventario</small><strong>$ 245.000</strong><small>En stock · 14 unidades</small></div>
+            <div class="app-search">Buscar producto o versión</div>
+            <div class="app-item"><b>Café molido</b><span>250 g · 8 unidades</span><strong>$ 18.000</strong></div>
+            <div class="app-item"><b>Té verde</b><span>Caja · 6 unidades</span><strong>$ 16.833</strong></div>
+          </div>
+        </div>
+        <div class="art-caption">Vista ilustrativa</div>
+      </div>
+    </section>
+
+    <section class="features" id="funciones" aria-labelledby="features-title">
+      <p class="eyebrow"><span></span> Funciones</p>
+      <h2 id="features-title">Lo esencial para tu negocio</h2>
+      <div class="feature-grid">
+        <article><span class="feature-number">01</span><h3>Productos y versiones</h3><p>Organiza cada presentación con su precio y cantidad.</p></article>
+        <article><span class="feature-number">02</span><h3>Ventas y existencias</h3><p>Registra ventas, consulta el historial y repón productos agotados.</p></article>
+        <article><span class="feature-number">03</span><h3>Sin conexión</h3><p>Tu inventario se guarda en el celular y está disponible sin cuenta.</p></article>
+      </div>
+    </section>
+    <section class="install" aria-labelledby="install-title">
+      <h2 id="install-title">Cómo instalar</h2>
+      <ol>
+        <li>Descarga el archivo <strong>Gojintory.apk</strong>.</li>
+        <li>Ábrelo en tu celular Android.</li>
+        <li>Si Android lo solicita, permite la instalación desde esa fuente y pulsa <strong>Instalar</strong>.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <span>Gojintory</span>
+    <a href="/privacidad.html">Política de privacidad</a>
+  </footer>
+</body>
 </html>
