@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Gojintory",
+    "slug": "inventario-goji",
+    "version": "1.0.1",
+    "platforms": ["android"],
+    "orientation": "portrait",
+    "android": {
+      "versionCode": 2,
+      "package": "com.inventariogoji.app",
+      "allowBackup": false
+    }
+  }
+}
