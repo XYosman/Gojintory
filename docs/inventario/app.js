@@ -30,9 +30,10 @@ function openAction(kind,id) {
 $('#loginForm').addEventListener('submit',async e=>{e.preventDefault(); try{ await api('login',Object.fromEntries(new FormData(e.target))); e.target.reset(); data=await api('inventory'); $('#message').textContent=''; showDashboard(); }catch(err){$('#message').textContent=err.message;} });
 $('#logout').addEventListener('click',async()=>{try{await api('logout',{});}finally{data=null;showLogin();}});
 $('#new').addEventListener('click',()=>openAction('new'));
+$('#new-mobile').addEventListener('click',()=>openAction('new'));
 $('#close').addEventListener('click',()=>$('#dialog').close());
 $('#search').addEventListener('input',render);
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.tab;render();}));
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.tab;$('#search').value='';render();}));
 $('#list').addEventListener('click',e=>{const b=e.target.closest('[data-action]'); if(b)openAction(b.dataset.action,Number(b.dataset.id));});
 $('#actionForm').addEventListener('submit',async e=>{e.preventDefault(); const payload=Object.fromEntries(new FormData(e.target)); try{data=await api(action==='new'||action==='add'?'variant':action,payload); $('#dialog').close(); $('#message').textContent=''; render();}catch(err){$('#message').textContent=err.message; $('#dialog').close();}});
 api('inventory').then(snapshot=>{data=snapshot;showDashboard();}).catch(()=>showLogin());
